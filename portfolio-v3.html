@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antonio Aguirre — Data, Automation & Analytics</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}:root{--bg:#07111f;--panel:#0e1b2d;--panel2:#13243a;--text:#f6f8fb;--muted:#91a3ba;--line:rgba(255,255,255,.09);--cyan:#5de7ff;--violet:#a092ff;--blue:#6aa9ff;--amber:#ffc76f;--green:#69e5a7;--rose:#ff829f}
+html{scroll-behavior:smooth}body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 80% 4%,rgba(93,231,255,.09),transparent 25%),radial-gradient(circle at 15% 18%,rgba(160,146,255,.06),transparent 20%),var(--bg);color:var(--text)}a{color:inherit;text-decoration:none}button{font:inherit}
+.wrap{width:min(1180px,calc(100% - 40px));margin:auto}nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:-.03em;display:flex;gap:10px;align-items:center}.mark{width:31px;height:31px;border-radius:8px;background:linear-gradient(135deg,var(--cyan),var(--violet));display:grid;place-items:center;color:#07111f;font-weight:900;font-size:.75rem}.navlinks{display:flex;gap:27px;color:var(--muted);font-size:.88rem}
+.hero{min-height:760px;display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center;padding:70px 0 100px}.eyebrow{font-size:.72rem;letter-spacing:.17em;color:var(--cyan);font-weight:800;text-transform:uppercase}h1{font-size:clamp(4rem,7.2vw,7.4rem);line-height:.89;letter-spacing:-.07em;margin:22px 0 28px}h1 span{background:linear-gradient(90deg,var(--cyan),#d6eaff,var(--violet));color:transparent;background-clip:text;-webkit-background-clip:text}.lead{color:var(--muted);font-size:1.12rem;line-height:1.7;max-width:720px}.actions{display:flex;gap:12px;margin-top:32px}.btn{padding:13px 17px;border:1px solid var(--line);border-radius:11px;font-weight:750;background:rgba(255,255,255,.03)}.btn.primary{background:#fff;color:#07111f}
+.hero-panel{border:1px solid var(--line);background:linear-gradient(180deg,rgba(18,35,57,.92),rgba(9,20,34,.94));border-radius:22px;padding:26px;box-shadow:0 30px 90px rgba(0,0,0,.3)}.hp-label{font-size:.65rem;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}.hp-title{font-size:1.5rem;margin:8px 0 23px;letter-spacing:-.03em}.pipeline{display:grid;gap:10px}.pipe{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:12px;border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:11px;padding:12px}.pipe b{width:26px;height:26px;border-radius:7px;background:rgba(93,231,255,.13);display:grid;place-items:center;color:var(--cyan);font-size:.7rem}.pipe span{font-size:.83rem}.pipe em{font-size:.68rem;color:#69e5a7;font-style:normal}
+.section{padding:100px 0}.head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:48px}.idx{font-size:.69rem;letter-spacing:.16em;color:var(--cyan);margin-bottom:11px}h2{font-size:clamp(2.6rem,4.5vw,4.8rem);line-height:.98;letter-spacing:-.055em}.head p{max-width:530px;color:var(--muted);line-height:1.7}
+.story-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.story{border:1px solid var(--line);border-radius:20px;background:rgba(14,27,45,.72);padding:34px}.story.big{min-height:310px;display:flex;flex-direction:column;justify-content:space-between}.story.big p{font-size:1.5rem;line-height:1.45;letter-spacing:-.025em}.micro{font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}.stat{border:1px solid var(--line);border-radius:18px;padding:24px;background:rgba(255,255,255,.025);display:flex;flex-direction:column;justify-content:space-between}.stat strong{font-size:2.2rem;letter-spacing:-.05em}.stat span{font-size:.79rem;color:var(--muted)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}.filter{border:1px solid var(--line);background:transparent;color:var(--muted);padding:9px 13px;border-radius:999px;cursor:pointer}.filter.active,.filter:hover{background:#fff;color:#07111f}
+.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.project-card{border:1px solid var(--line);border-radius:21px;overflow:hidden;background:rgba(10,22,38,.86);transition:.22s}.project-card:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.18)}.project-visual{height:220px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;background:linear-gradient(145deg,#13263e,#0b1828)}.project-visual.cyan{background:radial-gradient(circle at 90% 8%,rgba(93,231,255,.24),transparent 30%),linear-gradient(145deg,#10283b,#0b1828)}.project-visual.violet{background:radial-gradient(circle at 90% 8%,rgba(160,146,255,.25),transparent 30%),linear-gradient(145deg,#1c2341,#0b1828)}.project-visual.blue{background:radial-gradient(circle at 90% 8%,rgba(106,169,255,.24),transparent 30%),linear-gradient(145deg,#10243c,#0b1828)}.project-visual.amber{background:radial-gradient(circle at 90% 8%,rgba(255,199,111,.22),transparent 30%),linear-gradient(145deg,#2a2519,#0b1828)}.project-visual.green{background:radial-gradient(circle at 90% 8%,rgba(105,229,167,.21),transparent 30%),linear-gradient(145deg,#122c2a,#0b1828)}.project-visual.rose{background:radial-gradient(circle at 90% 8%,rgba(255,130,159,.23),transparent 30%),linear-gradient(145deg,#2d1f2e,#0b1828)}.visual-top{display:flex;justify-content:space-between;font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.7)}.flow-mini{display:flex;align-items:center;gap:8px}.flow-mini div{padding:11px;border:1px solid rgba(255,255,255,.12);border-radius:9px;background:rgba(5,12,22,.28);font-size:.61rem;letter-spacing:.12em}.flow-mini i{height:1px;flex:1;background:rgba(255,255,255,.22)}.visual-caption{font-size:.57rem;letter-spacing:.12em;color:rgba(255,255,255,.48)}.project-body{padding:27px}.project-kicker{font-size:.68rem;color:var(--cyan);letter-spacing:.13em;text-transform:uppercase;font-weight:800}.project-body h3{font-size:1.75rem;letter-spacing:-.04em;margin:8px 0 12px}.project-body p{color:var(--muted);line-height:1.65}.stack{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}.stack span{font-size:.67rem;padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:#12243a;color:#b5c3d3}.case-btn{border:0;background:transparent;color:white;margin-top:23px;font-size:.84rem;font-weight:760;cursor:pointer}.case-btn span{color:var(--cyan);margin-left:5px}
+.method{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.mstep{border-top:1px solid var(--line);padding-top:20px}.mstep b{font-size:.7rem;color:var(--cyan)}.mstep h4{margin:10px 0 7px}.mstep p{font-size:.82rem;color:var(--muted);line-height:1.5}
+.evidence{border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,rgba(19,36,58,.9),rgba(10,22,38,.9));padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.evidence-blank{height:250px;border:1px dashed rgba(255,255,255,.18);border-radius:16px;display:grid;place-items:center;text-align:center;color:var(--muted);padding:30px;background:rgba(0,0,0,.08)}.evidence h3{font-size:2rem;letter-spacing:-.04em;margin-bottom:13px}.evidence p{color:var(--muted);line-height:1.7}
+footer{border-top:1px solid var(--line);padding:28px 0 45px;color:var(--muted);font-size:.79rem}.foot{display:flex;justify-content:space-between}
+.modal{display:none;position:fixed;inset:0;z-index:50}.modal.show{display:block}.backdrop{position:absolute;inset:0;background:rgba(0,0,0,.74);backdrop-filter:blur(8px)}.modal-card{position:relative;z-index:1;width:min(940px,calc(100% - 28px));max-height:91vh;overflow:auto;margin:4.5vh auto;background:#0b1828;border:1px solid var(--line);border-radius:23px;box-shadow:0 30px 100px rgba(0,0,0,.5)}.modal-top{padding:38px 40px 30px;border-bottom:1px solid var(--line)}.modal-close{position:absolute;right:20px;top:14px;border:0;background:transparent;color:white;font-size:1.8rem;cursor:pointer}.modal-tag{font-size:.68rem;letter-spacing:.14em;color:var(--cyan);text-transform:uppercase}.modal-top h3{font-size:2.55rem;letter-spacing:-.052em;margin:10px 0 15px}.modal-top p{color:var(--muted);font-size:1.02rem;line-height:1.7;max-width:800px}.modal-body{padding:34px 40px 42px}.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.block h4{font-size:.72rem;color:var(--cyan);letter-spacing:.13em;text-transform:uppercase;margin-bottom:12px}.block p,.block li{color:#aab9cb;line-height:1.7;font-size:.9rem}.block ul{list-style:none;display:grid;gap:8px}.block li{position:relative;padding-left:17px}.block li:before{content:"•";position:absolute;left:0;color:var(--cyan)}.full{grid-column:1/-1}.case-flow{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.case-flow div{border:1px solid var(--line);border-radius:11px;padding:14px;text-align:center;background:rgba(255,255,255,.025);font-size:.76rem;color:#c7d2df;position:relative}.shot-placeholder{height:240px;border:1px dashed rgba(255,255,255,.18);border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;color:var(--muted);background:rgba(255,255,255,.015)}.status-real{display:inline-flex;margin-top:12px;font-size:.7rem;color:#ffc76f;border:1px solid rgba(255,199,111,.25);padding:6px 9px;border-radius:999px}
+.reveal{opacity:0;transform:translateY(16px);transition:.6s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.hero,.story-grid,.evidence{grid-template-columns:1fr}.projects-grid{grid-template-columns:1fr}.navlinks{display:none}.method{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}h1{font-size:3.55rem}.hero{padding-top:65px}.section{padding:75px 0}.head{display:block}.head p{margin-top:20px}.stats,.method,.case-grid,.case-flow{grid-template-columns:1fr}.modal-top,.modal-body{padding-left:22px;padding-right:22px}.foot{flex-direction:column;gap:8px}}
+</style></head>
+<body>
+<div class="wrap"><nav><a class="brand" href="#"><span class="mark">AA</span>Antonio Aguirre</a><div class="navlinks"><a href="#about">Perfil</a><a href="#projects">Proyectos</a><a href="#method">Método</a><a href="#evidence">Evidencia</a></div></nav>
+<section class="hero"><div><div class="eyebrow">Data · Automation · Business Analytics</div><h1>Automatización con <span>contexto de negocio.</span></h1><p class="lead">Proyectos reales de finanzas, reporting, forecasting, operaciones comerciales y geoanalytics. Cada caso explica no solo qué construí, sino qué proceso había detrás, qué reglas se automatizaron y cómo se validó el resultado.</p><div class="actions"><a class="btn primary" href="#projects">Ver proyectos</a><a class="btn" href="#method">Cómo trabajo</a></div></div>
+<div class="hero-panel reveal"><div class="hp-label">Automation pipeline</div><div class="hp-title">Del dato desordenado a una herramienta usable</div><div class="pipeline"><div class="pipe"><b>01</b><span>Entender el proceso real</span><em>BUSINESS</em></div><div class="pipe"><b>02</b><span>Formalizar reglas y excepciones</span><em>LOGIC</em></div><div class="pipe"><b>03</b><span>Automatizar y documentar</span><em>PYTHON</em></div><div class="pipe"><b>04</b><span>Validar contra casos reales</span><em>QA</em></div><div class="pipe"><b>05</b><span>Entregar para uso no técnico</span><em>PRODUCT</em></div></div></div></section></div>
+
+<section class="section" id="about"><div class="wrap"><div class="head"><div><div class="idx">01 / PERFIL</div><h2>No hago scripts aislados.<br>Construyo procesos.</h2></div><p>El valor está en convertir conocimiento operativo —reglas, excepciones, controles y decisiones— en sistemas repetibles y auditables.</p></div>
+<div class="story-grid"><div class="story big reveal"><div class="micro">Enfoque</div><p>Combino <b>Economía, datos y automatización</b>. Primero entiendo qué hace una persona y por qué lo hace; después traduzco ese criterio a una herramienta que reduce trabajo manual sin perder control.</p><div class="micro">Finance · Sales Ops · Reporting · Geoanalytics · Forecasting</div></div><div class="stats"><div class="stat reveal"><strong>9</strong><span>casos documentados</span></div><div class="stat reveal"><strong>49/49</strong><span>provincias validadas</span></div><div class="stat reveal"><strong>Python</strong><span>automatización y QA</span></div><div class="stat reveal"><strong>Excel</strong><span>entrega al negocio</span></div></div></div></div></section>
+
+<section class="section" id="projects"><div class="wrap"><div class="head"><div><div class="idx">02 / CASE STUDIES</div><h2>Qué automatizamos.<br>Cómo lo hicimos.</h2></div><p>Abre cada proyecto para ver el proceso previo, el flujo automatizado, las reglas implementadas, controles de calidad y entregables.</p></div>
+<div class="filters"><button class="filter active" data-filter="all">Todos</button><button class="filter" data-filter="python">Python</button><button class="filter" data-filter="finance">Finance</button><button class="filter" data-filter="excel">Excel</button><button class="filter" data-filter="geo">Geoanalytics</button><button class="filter" data-filter="forecast">Forecasting</button></div>
+<div class="projects-grid">
+    <article class="project-card reveal" data-search="finance automation conciliación visa &amp; tickelia python pandas openpyxl excel pdf">
+      <div class="project-visual cyan">
+        <div class="visual-top"><span>01</span><span>Finance Automation</span></div>
+        <div class="flow-mini">
+          <div>INPUT</div><i></i><div>RULES</div><i></i><div>OUTPUT</div>
+        </div>
+        <div class="visual-caption">CASE STUDY · REAL BUSINESS PROCESS</div>
+      </div>
+      <div class="project-body">
+        <div class="project-kicker">Finance Automation</div>
+        <h3>Conciliación VISA & Tickelia</h3>
+        <p>Automatización integral del cierre de gastos corporativos, conciliando extractos VISA, gastos declarados, tickets, abonos y política de gasto.</p>
+        <div class="stack"><span>Python</span><span>pandas</span><span>openpyxl</span><span>Excel</span><span>PDF</span></div>
+        <button class="case-btn" onclick="openCase('01')">Abrir caso completo <span>↗</span></button>
+      </div>
+    </article>
+    <article class="project-card reveal" data-search="geoanalytics distribución comercial python pandas html javascript geoanalytics crm pyinstaller">
+      <div class="project-visual violet">
+        <div class="visual-top"><span>02</span><span>Geoanalytics</span></div>
+        <div class="flow-mini">
+          <div>INPUT</div><i></i><div>RULES</div><i></i><div>OUTPUT</div>
+        </div>
+        <div class="visual-caption">CASE STUDY · REAL BUSINESS PROCESS</div>
+      </div>
+      <div class="project-body">
+        <div class="project-kicker">Geoanalytics</div>
+        <h3>Distribución Comercial</h3>
+        <p>Motor de apoyo a la redistribución territorial de clientes y hospitales combinando facturación, potencial, continuidad comercial y geografía.</p>
+        <div class="stack"><span>Python</span><span>pandas</span><span>HTML</span><span>JavaScript</span><span>Geoanalytics</span></div>
+        <button class="case-btn" onclick="openCase('02')">Abrir caso completo <span>↗</span></button>
+      </div>
+    </article>
+    <article class="project-card reveal" data-search="business intelligence reporting comercial por provincias python excel xml/xlsx reporting qa">
+      <div class="project-visual blue">
+        <div class="visual-top"><span>03</span><span>Business Intelligence</span></div>
+        <div class="flow-mini">
+          <div>INPUT</div><i></i><div>RULES</div><i></i><div>OUTPUT</div>
+        </div>
+        <div class="visual-caption">CASE STUDY · REAL BUSINESS PROCESS</div>
+      </div>
+      <div class="project-body">
+        <div class="project-kicker">Business Intelligence</div>
+        <h3>Reporting Comercial por Provincias</h3>
+        <p>Generación automática de informes comerciales por provincia y zona a partir del histórico nacional de ventas.</p>
+        <div class="stack"><span>Python</span><span>Excel</span><span>XML/XLSX</span><span>Reporting</span><span>QA</span></div>
+        <button class="case-btn" onclick="openCase('03')">Abrir caso completo <span>↗</span></button>
+      </div>
+    </article>
+    <article class="project-card reveal" data-search="fp&amp;a / sales simulador de rentabilidad comercial excel financial modeling pricing python qa">
+      <div class="project-visual amber">
+        <div class="visual-top"><span>04</span><span>FP&A / Sales</span></div>
+        <div class="flow-mini">
+          <div>INPUT</div><i></i><div>RULES</div><i></i><div>OUTPUT</div>
+        </div>
+        <div class="visual-caption">CASE STUDY · REAL BUSINESS PROCESS</div>
+      </div>
+      <div class="project-body">
+        <div class="project-kicker">FP&A / Sales</div>
+        <h3>Simulador de Rentabilidad Comercial</h3>
+        <p>Herramienta Excel para simular operaciones de venta directa, arrendamiento, cesión y amortización desde un objetivo de rentabilidad.</p>
+        <div class="stack"><span>Excel</span><span>Financial Modeling</span><span>Pricing</span><span>Python QA</span></div>
+        <button class="case-btn" onclick="openCase('04')">Abrir caso completo <span>↗</span></button>
+      </div>
+    </article>
+    <article class="project-card reveal" data-search="forecasting predicción explicable de costes python pandas forecasting excel model validation">
+      <div class="project-visual green">
+        <div class="visual-top"><span>05</span><span>Forecasting</span></div>
+        <div class="flow-mini">
+          <div>INPUT</div><i></i><div>RULES</div><i></i><div>OUTPUT</div>
+        </div>
+        <div class="visual-caption">CASE STUDY · REAL BUSINESS PROCESS</div>
+      </div>
+      <div class="project-body">
+        <div class="project-kicker">Forecasting</div>
+        <h3>Predicción Explicable de Costes</h3>
+        <p>Modelo que transforma un escenario de ingresos en una previsión detallada de costes por cuenta contable y centro de coste.</p>
+        <div class="stack"><span>Python</span><span>pandas</span><span>Forecasting</span><span>Excel</span><span>Model Validation</span></div>
+        <button class="case-btn" onclick="openCase('05')">Abrir caso completo <span>↗</span></button>
+      </div>
+    </article>
+    <article class="project-card reveal" data-search="finance operations reclamación de deuda python pandas excel outlook">
+      <div class="project-visual rose">
+        <div class="visual-top"><span>06</span><span>Finance Operations</span></div>
+        <div class="flow-mini">
+          <div>INPUT</div><i></i><div>RULES</div><i></i><div>OUTPUT</div>
+        </div>
+        <div class="visual-caption">CASE STUDY · REAL BUSINESS PROCESS</div>
+      </div>
+      <div class="project-body">
+        <div class="project-kicker">Finance Operations</div>
+        <h3>Reclamación de Deuda</h3>
+        <p>Pipeline para decidir qué facturas pueden reclamarse y preparar comunicaciones personalizadas sin enviar nada automáticamente.</p>
+        <div class="stack"><span>Python</span><span>pandas</span><span>Excel</span><span>Outlook</span></div>
+        <button class="case-btn" onclick="openCase('06')">Abrir caso completo <span>↗</span></button>
+      </div>
+    </article>
+    <article class="project-card reveal" data-search="accounting automation provisión visa + combustible python pandas excel">
+      <div class="project-visual cyan">
+        <div class="visual-top"><span>07</span><span>Accounting Automation</span></div>
+        <div class="flow-mini">
+          <div>INPUT</div><i></i><div>RULES</div><i></i><div>OUTPUT</div>
+        </div>
+        <div class="visual-caption">CASE STUDY · REAL BUSINESS PROCESS</div>
+      </div>
+      <div class="project-body">
+        <div class="project-kicker">Accounting Automation</div>
+        <h3>Provisión VISA + Combustible</h3>
+        <p>Consolidación mensual de gastos de tarjeta y combustible por empleado para preparar la provisión contable.</p>
+        <div class="stack"><span>Python</span><span>pandas</span><span>Excel</span></div>
+        <button class="case-btn" onclick="openCase('07')">Abrir caso completo <span>↗</span></button>
+      </div>
+    </article>
+    <article class="project-card reveal" data-search="tax &amp; validation validación solred python pdf excel tax rules">
+      <div class="project-visual violet">
+        <div class="visual-top"><span>08</span><span>Tax & Validation</span></div>
+        <div class="flow-mini">
+          <div>INPUT</div><i></i><div>RULES</div><i></i><div>OUTPUT</div>
+        </div>
+        <div class="visual-caption">CASE STUDY · REAL BUSINESS PROCESS</div>
+      </div>
+      <div class="project-body">
+        <div class="project-kicker">Tax & Validation</div>
+        <h3>Validación SOLRED</h3>
+        <p>Automatización para revisar facturas de combustible y servicios asociados aplicando reglas fiscales dependientes del concepto y la fecha.</p>
+        <div class="stack"><span>Python</span><span>PDF</span><span>Excel</span><span>Tax Rules</span></div>
+        <button class="case-btn" onclick="openCase('08')">Abrir caso completo <span>↗</span></button>
+      </div>
+    </article>
+    <article class="project-card reveal" data-search="product development our story python desktop ui product thinking">
+      <div class="project-visual rose">
+        <div class="visual-top"><span>09</span><span>Product Development</span></div>
+        <div class="flow-mini">
+          <div>INPUT</div><i></i><div>RULES</div><i></i><div>OUTPUT</div>
+        </div>
+        <div class="visual-caption">CASE STUDY · REAL BUSINESS PROCESS</div>
+      </div>
+      <div class="project-body">
+        <div class="project-kicker">Product Development</div>
+        <h3>OUR STORY</h3>
+        <p>Aplicación de escritorio desarrollada como producto personal, con módulos de día a día, planes y contenido privado.</p>
+        <div class="stack"><span>Python</span><span>Desktop UI</span><span>Product Thinking</span></div>
+        <button class="case-btn" onclick="openCase('09')">Abrir caso completo <span>↗</span></button>
+      </div>
+    </article></div></div></section>
+
+<section class="section" id="method"><div class="wrap"><div class="head"><div><div class="idx">03 / MÉTODO</div><h2>Una automatización<br>que se pueda defender.</h2></div><p>El objetivo no es únicamente que “funcione en mi ordenador”, sino saber de dónde sale cada resultado y qué ocurre cuando aparece una excepción.</p></div>
+<div class="method"><div class="mstep reveal"><b>01</b><h4>Proceso</h4><p>Mapear quién hace qué, con qué datos y qué decisiones toma.</p></div><div class="mstep reveal"><b>02</b><h4>Reglas</h4><p>Convertir decisiones y excepciones en lógica explícita.</p></div><div class="mstep reveal"><b>03</b><h4>Motor</h4><p>Automatizar transformación, cálculo y generación de salidas.</p></div><div class="mstep reveal"><b>04</b><h4>QA</h4><p>Comparar con fuentes originales y casos históricos.</p></div><div class="mstep reveal"><b>05</b><h4>Entrega</h4><p>Crear una salida que pueda utilizar alguien no técnico.</p></div></div></div></section>
+
+<section class="section" id="evidence"><div class="wrap"><div class="head"><div><div class="idx">04 / EVIDENCIA VISUAL</div><h2>Capturas reales,<br>no mockups falsos.</h2></div><p>La web queda preparada para incorporar resultados reales de los proyectos. Solo se publicarán imágenes anonimizadas y verificadas.</p></div>
+<div class="evidence"><div><h3>Zona reservada para entregables reales</h3><p>Mapas interactivos, informes provinciales, plantillas comerciales, modelos de forecasting y cierres de VISA pueden convertirse en una galería visual cuando tengamos la versión exacta que quieras enseñar. No voy a recrear un Excel “parecido” y presentarlo como real.</p></div><div class="evidence-blank">CAPTURAS REALES PENDIENTES<br><br><small>Subiremos únicamente versiones anonimizadas de los entregables.</small></div></div></div></section>
+
+<footer><div class="wrap foot"><span>Antonio Aguirre · Data & Automation Portfolio</span><span>Versión anonimizada · 2026</span></div></footer>
+
+<div class="modal" id="modal"><div class="backdrop" onclick="closeCase()"></div><article class="modal-card"><button class="modal-close" onclick="closeCase()">×</button><div id="modalContent"></div></article></div>
+<script>
+const PROJECTS=[{"num": "01", "tag": "Finance Automation", "title": "Conciliación VISA & Tickelia", "accent": "cyan", "summary": "Automatización integral del cierre de gastos corporativos, conciliando extractos VISA, gastos declarados, tickets, abonos y política de gasto.", "problem": "El cierre requería revisar persona a persona movimientos de tarjeta, justificantes, proyectos, importes, abonos y excepciones. Un pequeño error podía provocar diferencias entre el gasto declarado, VISA y la documentación final.", "before": ["Comparación manual de múltiples fuentes", "Revisión individual por empleado", "Detección manual de movimientos faltantes o extraviados", "Preparación separada de documentación final"], "flow": ["PDF/Tickelia + VISA", "Normalización de movimientos", "Matching y reglas de negocio", "Clasificación y control", "Excel / PDF final"], "automation": ["El PDF oficial de gastos actúa como fuente principal del gasto declarado.", "VISA se utiliza para validar y completar el importe conciliado, manteniendo controles independientes entre ambas fuentes.", "Se aplican reglas para efectivo, movimientos extraviados, gastos personales, abonos y operaciones SOLRED.", "Se generan tablas por empleado y resúmenes contables.", "En la fase documental, se unen VISA, justificantes y hoja Excel en un único PDF por empleado."], "controls": ["H/Importe debe cuadrar con el PDF oficial", "J/Validado debe cuadrar con VISA real", "Si aparece en PDF no puede clasificarse como extraviado", "Las diferencias dudosas no se automatizan sin una regla segura"], "impact": ["22–24 empleados por cierre", "Clasificación automática OK / EXCEDIDO / REVISAR", "Histórico mensual consolidado", "Proceso documental por empleado"], "stack": ["Python", "pandas", "openpyxl", "Excel", "PDF"], "visual": "Pendiente: captura anonimizada del Excel final y del paquete PDF por empleado."}, {"num": "02", "tag": "Geoanalytics", "title": "Distribución Comercial", "accent": "violet", "summary": "Motor de apoyo a la redistribución territorial de clientes y hospitales combinando facturación, potencial, continuidad comercial y geografía.", "problem": "Había que redistribuir una cartera real entre comerciales sin limitarse a repartir facturación: importaban la proximidad, operaciones ya iniciadas, territorio, carga comercial y minimizar cambios innecesarios.", "before": ["Datos repartidos entre ventas, CRM y tablas de equivalencias", "Direcciones y coordenadas con distintos niveles de calidad", "Decisiones territoriales difíciles de comparar", "Necesidad de explicar cada cambio comercial"], "flow": ["CRM + Ventas + MARKE", "Normalización territorial", "Geolocalización / caché", "Motor de propuestas", "Mapa + KPIs + auditoría"], "automation": ["Integración de clientes, vendedores, provincias, ventas históricas y coordenadas.", "Reglas de continuidad para conservar operaciones ya iniciadas por un comercial.", "Motor de compensación que busca alternativas territoriales sin intentar igualar artificialmente la facturación.", "Mapas HTML interactivos con filtros por territorio, vendedor y provincia.", "Persistencia de decisiones y escenarios para continuar el análisis sin perder el estado.", "Empaquetado final como aplicación Windows para un usuario sin Python instalado."], "controls": ["Auditoría independiente del motor", "Validación de integridad mediante hashes", "Pruebas del ejecutable real", "Prevención de doble instancia", "Versionado y conservación del motor validado"], "impact": ["Cientos de ship-to geolocalizados", "Mapas HTML interactivos", "Semáforo comercial y paneles KPI", "Aplicación Windows portable"], "stack": ["Python", "pandas", "HTML", "JavaScript", "Geoanalytics", "CRM", "PyInstaller"], "visual": "Pendiente: captura real del mapa interactivo y del panel de KPIs."}, {"num": "03", "tag": "Business Intelligence", "title": "Reporting Comercial por Provincias", "accent": "blue", "summary": "Generación automática de informes comerciales por provincia y zona a partir del histórico nacional de ventas.", "problem": "Dirección necesitaba comparar provincias, vendedores, clientes y productos con el mismo criterio y corte temporal, sin reconstruir 49 informes manualmente.", "before": ["Informes provinciales separados", "Riesgo de diferencias de criterio entre provincias", "Necesidad de conservar formato corporativo", "Validación manual frente al histórico nacional"], "flow": ["MARKETING001", "49 informes provinciales", "Cálculo YTD y KPIs", "Validación 49/49", "Resumen Norte / Centro-Sur"], "automation": ["Lectura de los 49 informes provinciales y comprobación de estructura.", "Cálculo de ventas YTD 2023–2026, clientes activos y retención.", "Ordenación y consolidación de provincias por zona comercial.", "Uso de un informe real como donante de formato para mantener la estética corporativa.", "Validación independiente contra MARKETING001 antes de publicar los resultados."], "controls": ["Se exigen exactamente 49 informes", "Corte temporal común para todas las provincias", "Publicación all-or-nothing si falla una validación", "Control de integridad de los archivos distribuidos"], "impact": ["49 provincias procesadas", "49/49 validaciones superadas", "Resúmenes por zona comercial", "Formato corporativo conservado"], "stack": ["Python", "Excel", "XML/XLSX", "Reporting", "QA"], "visual": "Pendiente: captura anonimizada de la hoja resumen por provincias."}, {"num": "04", "tag": "FP&A / Sales", "title": "Simulador de Rentabilidad Comercial", "accent": "amber", "summary": "Herramienta Excel para simular operaciones de venta directa, arrendamiento, cesión y amortización desde un objetivo de rentabilidad.", "problem": "Cada modalidad comercial tenía una lógica económica distinta y era difícil saber rápidamente qué descuento, cuota, consumo o duración permitía alcanzar el margen objetivo.", "before": ["Cálculos dispersos", "Comparación compleja entre modalidades", "Dificultad para saber el límite comercial", "Necesidad de revisar financiación, mantenimiento e intereses"], "flow": ["Datos de operación", "Costes + PVP + consumos", "Financiación / mantenimiento", "Cálculo GM", "Condición necesaria para objetivo"], "automation": ["El usuario introduce solo las variables necesarias y el modelo calcula el resto.", "En Venta Directa, la palanca principal es el descuento y se calcula el máximo permitido.", "En Arrendamiento, Cesión y Amortización se modelan cuotas, duración y financiación.", "Interés nominal, mantenimiento, torre y otros ingresos se incorporan al Gross Margin.", "El enfoque es inverso: el modelo calcula qué condición necesita la operación para cumplir el GM objetivo."], "controls": ["Entradas diferenciadas visualmente", "Reglas por modalidad", "Calendario financiero por meses", "Mensajes de revisión cuando la operación no cumple condiciones"], "impact": ["4 modalidades en una herramienta", "Simulación de escenarios", "Cálculo de GM y límites comerciales", "Calendario financiero integrado"], "stack": ["Excel", "Financial Modeling", "Pricing", "Python QA"], "visual": "Pendiente: captura real de la plantilla final. No se incluye una recreación ficticia."}, {"num": "05", "tag": "Forecasting", "title": "Predicción Explicable de Costes", "accent": "green", "summary": "Modelo que transforma un escenario de ingresos en una previsión detallada de costes por cuenta contable y centro de coste.", "problem": "No bastaba con obtener una cifra global de coste: había que explicar qué partidas crecerían, cuáles serían estables y por qué.", "before": ["Históricos mensuales con anomalías", "Relaciones distintas según cuenta", "Necesidad de reconciliar contra balances", "Previsión difícil de defender sin explicación"], "flow": ["Histórico mensual", "Limpieza y validación", "Relación coste–actividad", "Escenario de ingresos", "Forecast + explicación"], "automation": ["Validación del histórico mensual y detección de periodos problemáticos.", "Estimación por cuenta contable y centro de coste.", "Comparación entre comportamiento histórico y escenario futuro.", "Análisis de sensibilidad para comprobar cómo cambia la previsión.", "Generación de alertas y explicación de los principales drivers."], "controls": ["Contraste con balances anuales", "Detección de anomalías históricas", "Sensibilidad de las hipótesis", "Trazabilidad por cuenta y centro"], "impact": ["Forecast granular", "Escenarios de ingresos", "Sensibilidad y alertas", "Explicabilidad del resultado"], "stack": ["Python", "pandas", "Forecasting", "Excel", "Model Validation"], "visual": "Pendiente: captura del Excel de resultados y del informe explicable."}, {"num": "06", "tag": "Finance Operations", "title": "Reclamación de Deuda", "accent": "rose", "summary": "Pipeline para decidir qué facturas pueden reclamarse y preparar comunicaciones personalizadas sin enviar nada automáticamente.", "problem": "Antes de reclamar una deuda había que revisar cliente, tipo de documento, vencimiento, exclusiones y comunicaciones previas.", "before": ["Revisión manual factura a factura", "Riesgo de reclamar casos excluidos", "Búsqueda manual de hilos anteriores", "Preparación individual de tablas y correos"], "flow": ["Clientes + Facturas", "Reglas de elegibilidad", "Exclusiones", "Histórico de contacto", "Borrador Outlook"], "automation": ["Unión de base de clientes y facturas pendientes.", "Clasificación por tipo documental y estado de vencimiento.", "Exclusión automática de casos públicos o no reclamables según reglas definidas.", "Generación de una tabla corta por cliente con total pendiente.", "Preparación de borradores en Outlook para revisión humana, sin envío automático."], "controls": ["No se envía correo automáticamente", "Los casos ambiguos quedan para revisión", "Se conserva histórico para respetar hilos previos", "Separación entre decisión financiera y lenguaje del correo"], "impact": ["19 borradores validados en una ejecución", "Reglas por documento y vencimiento", "Histórico de reclamaciones", "Reducción del trabajo repetitivo"], "stack": ["Python", "pandas", "Excel", "Outlook"], "visual": "Pendiente: captura anonimizada de la tabla de deuda y de un borrador de correo."}, {"num": "07", "tag": "Accounting Automation", "title": "Provisión VISA + Combustible", "accent": "cyan", "summary": "Consolidación mensual de gastos de tarjeta y combustible por empleado para preparar la provisión contable.", "problem": "El cierre requería unir fuentes distintas, tratar anticipos, lavados y movimientos especiales y llegar a una cifra coherente por empleado.", "before": ["Fuentes separadas", "Tratamientos distintos según movimiento", "Ajustes manuales mensuales", "Riesgo de descuadres"], "flow": ["VISA + SOLRED", "Normalización", "Reglas especiales", "Agrupación empleado", "Provisión mensual"], "automation": ["Consolidación de extractos", "Tratamiento específico de anticipos y adelantos", "Reglas para SOLRED y lavados", "Agrupación final por empleado"], "controls": ["Revisión de descuadres mensuales", "Separación de movimientos especiales", "Validación de totales por fuente"], "impact": ["Proceso recurrente reproducible", "Consolidación multi-fuente", "Salida preparada para cierre"], "stack": ["Python", "pandas", "Excel"], "visual": "Pendiente: captura del Excel mensual de provisión."}, {"num": "08", "tag": "Tax & Validation", "title": "Validación SOLRED", "accent": "violet", "summary": "Automatización para revisar facturas de combustible y servicios asociados aplicando reglas fiscales dependientes del concepto y la fecha.", "problem": "Una misma factura podía mezclar combustible, tienda, lavados y descuentos con tratamientos fiscales distintos.", "before": ["Lectura manual de facturas", "Separación manual por concepto", "Cambios de criterio según fecha", "Asignación manual a empleados"], "flow": ["PDF factura", "Extracción / clasificación", "Regla fiscal", "Mapeo empleado", "Validación final"], "automation": ["Clasificación de combustible y servicios", "Aplicación del IVA correspondiente por fecha y concepto", "Tratamiento específico de lavados y tienda", "Mapeo de empleados y códigos internos"], "controls": ["Contraste contra facturas reales", "Pruebas con lotes históricos", "Reglas explícitas por fecha"], "impact": ["Lotes 2025–2026 validados", "Reglas temporales de IVA", "Proceso repetible"], "stack": ["Python", "PDF", "Excel", "Tax Rules"], "visual": "Pendiente: captura de la salida validada. Las facturas fuente reales no se publican por privacidad."}, {"num": "09", "tag": "Product Development", "title": "OUR STORY", "accent": "rose", "summary": "Aplicación de escritorio desarrollada como producto personal, con módulos de día a día, planes y contenido privado.", "problem": "El objetivo no era hacer un script, sino una aplicación agradable y fácil de abrir para una persona no técnica.", "before": ["Ideas separadas", "Necesidad de navegación y persistencia", "Dependencia inicial de consola", "Experiencia de usuario por definir"], "flow": ["Módulos", "Interfaz", "Persistencia", "Lanzamiento", "Empaquetado"], "automation": ["Arquitectura modular", "Navegación entre secciones", "Persistencia local", "Apertura simplificada sin depender de consola"], "controls": ["Estructura de carpetas fija", "Separación de módulos", "Ejecución orientada a usuario final"], "impact": ["Aplicación funcional", "Arquitectura extensible", "Enfoque de producto"], "stack": ["Python", "Desktop UI", "Product Thinking"], "visual": "Pendiente: captura real de la interfaz de la aplicación."}];
+function esc(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
+function list(items){return '<ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'}
+function openCase(num){
+ const p=PROJECTS.find(x=>x.num===num);
+ document.getElementById('modalContent').innerHTML=`
+ <div class="modal-top"><div class="modal-tag">${esc(p.tag)} · CASE ${esc(p.num)}</div><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p></div>
+ <div class="modal-body"><div class="case-grid">
+   <div class="block"><h4>Problema de negocio</h4><p>${esc(p.problem)}</p></div>
+   <div class="block"><h4>Antes de automatizar</h4>${list(p.before)}</div>
+   <div class="block full"><h4>Flujo automatizado</h4><div class="case-flow">${p.flow.map(x=>'<div>'+esc(x)+'</div>').join('')}</div></div>
+   <div class="block"><h4>Qué automatizamos</h4>${list(p.automation)}</div>
+   <div class="block"><h4>Cómo lo controlamos</h4>${list(p.controls)}</div>
+   <div class="block"><h4>Alcance / resultado</h4>${list(p.impact)}<div class="stack">${p.stack.map(x=>'<span>'+esc(x)+'</span>').join('')}</div></div>
+   <div class="block"><h4>Evidencia visual</h4><div class="shot-placeholder">${esc(p.visual)}</div><span class="status-real">No se ha usado una captura inventada</span></div>
+ </div></div>`;
+ document.getElementById('modal').classList.add('show');document.body.style.overflow='hidden';
+}
+function closeCase(){document.getElementById('modal').classList.remove('show');document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCase()});
+document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');let f=b.dataset.filter;document.querySelectorAll('.project-card').forEach(c=>c.style.display=(f==='all'||c.dataset.search.includes(f))?'block':'none')});
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script></body></html>
